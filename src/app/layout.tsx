@@ -6,6 +6,7 @@ import { NoiseOverlay } from "@/components/layout/NoiseOverlay";
 import { CustomCursor } from "@/components/layout/CustomCursor";
 import { ScrollProgress } from "@/components/layout/ScrollProgress";
 import { Preloader } from "@/components/layout/Preloader";
+import { getSiteUrl, SITE_NAME } from "@/lib/site";
 import "./globals.css";
 
 const spaceGrotesk = Space_Grotesk({
@@ -29,7 +30,7 @@ const jetbrainsMono = JetBrains_Mono({
   display: "swap",
 });
 
-const siteUrl = "https://nileshvaland.dev";
+const siteUrl = getSiteUrl();
 
 export const viewport: Viewport = {
   themeColor: "#FAF7F2",
@@ -40,14 +41,19 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
+  applicationName: SITE_NAME,
   title: {
-    default: "Nilesh Valand | Python & AI Backend Engineer",
+    default: "Nilesh Valand | Python & AI Backend Developer",
     template: "%s | Nilesh Valand",
   },
   description:
-    "Software Engineer & Python AI Backend Developer based in Ahmedabad, India. Building AI voice agent platforms, LangGraph workflows, RAG pipelines, FastAPI backends, and async Celery systems.",
+    "Nilesh Valand — Software Engineer & Python AI Backend Developer in Ahmedabad, India. Building AI voice agent platforms, LangGraph workflows, RAG pipelines, FastAPI backends, and async Celery systems.",
+  alternates: {
+    canonical: "/",
+  },
   keywords: [
     "Nilesh Valand",
+    "Nilesh Valand Portfolio",
     "Python Backend Developer",
     "AI Backend Engineer",
     "FastAPI",
@@ -60,21 +66,24 @@ export const metadata: Metadata = {
     "Redis",
     "Ahmedabad",
     "Kalimera.ai",
+    "The One Technologies",
   ],
-  authors: [{ name: "Nilesh Valand", url: siteUrl }],
-  creator: "Nilesh Valand",
+  authors: [{ name: SITE_NAME, url: siteUrl }],
+  creator: SITE_NAME,
+  publisher: SITE_NAME,
+  manifest: "/manifest.webmanifest",
   openGraph: {
     type: "website",
     locale: "en_US",
     url: siteUrl,
-    title: "Nilesh Valand | Python & AI Backend Engineer",
+    title: "Nilesh Valand | Python & AI Backend Developer",
     description:
       "Building backend systems for AI-powered voice and automation platforms with Python, FastAPI, LangGraph, RAG, and Celery.",
-    siteName: "Nilesh Valand Portfolio",
+    siteName: SITE_NAME,
   },
   twitter: {
     card: "summary_large_image",
-    title: "Nilesh Valand | Python & AI Backend Engineer",
+    title: "Nilesh Valand | Python & AI Backend Developer",
     description:
       "Backend systems for AI-powered voice and automation platforms using Python, FastAPI, LangGraph, Pinecone, and Celery.",
   },

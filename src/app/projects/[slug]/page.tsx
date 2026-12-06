@@ -5,6 +5,7 @@ import { ArrowLeft } from "lucide-react";
 import { PORTFOLIO_DATA } from "@/data/portfolio";
 import { CaseStudyView } from "@/components/projects/CaseStudyView";
 import { Footer } from "@/components/layout/Footer";
+import { SITE_NAME } from "@/lib/site";
 
 interface ProjectPageProps {
   params: Promise<{ slug: string }>;
@@ -31,6 +32,14 @@ export async function generateMetadata({
   return {
     title: `${project.title} — Case Study`,
     description: project.description,
+    alternates: {
+      canonical: `/projects/${project.slug}`,
+    },
+    openGraph: {
+      title: `${project.title} | ${SITE_NAME}`,
+      description: project.description,
+      siteName: SITE_NAME,
+    },
   };
 }
 

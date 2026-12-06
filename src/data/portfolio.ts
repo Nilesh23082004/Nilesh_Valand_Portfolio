@@ -74,7 +74,7 @@ export const PORTFOLIO_DATA = {
     email: "nileshparekh2308@gmail.com",
     linkedinUrl: "https://www.linkedin.com/in/nilesh-valand-627557389",
     linkedinDisplay: "linkedin.com/in/nilesh-valand-627557389",
-    githubUrl: "", // Add your GitHub profile URL here when ready
+    githubUrl: "https://github.com/Nilesh23082004",
     avatarImage: "/images/nilesh-valand.jpg",
     resumeUrl: "/Nilesh_Valand_Resume.pdf",
     heroRoles: [
