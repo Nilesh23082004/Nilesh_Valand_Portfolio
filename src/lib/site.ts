@@ -10,5 +10,5 @@ export function getSiteUrl(): string {
   if (process.env.VERCEL_URL) {
     return `https://${process.env.VERCEL_URL}`;
   }
-  return "https://nilesh-valand-portfolio.vercel.app";
+  return "https://nileshvalandportfolio.vercel.app";
 }
