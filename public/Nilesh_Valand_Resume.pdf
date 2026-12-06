@@ -1,0 +1,124 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 2572 >>
+stream
+BT
+/F2 20 Tf
+1 0 0 1 54 760 Tm
+(NILESH VALAND) Tj
+/F1 12 Tf
+1 0 0 1 54 734 Tm
+(Software Engineer | Python & AI Backend Developer) Tj
+/F1 9.5 Tf
+1 0 0 1 54 716 Tm
+(Ahmedabad, India | nileshparekh2308@gmail.com | linkedin.com/in/nilesh-valand-627557389) Tj
+/F2 11.5 Tf
+1 0 0 1 54 692 Tm
+(SUMMARY) Tj
+/F1 10 Tf
+1 0 0 1 54 676 Tm
+(Builds backend systems for AI-powered voice and automation platforms using Python,) Tj
+/F1 10 Tf
+1 0 0 1 54 662 Tm
+(FastAPI, LangGraph. Skilled in LLM agent workflows, RAG pipelines, real-time STT/TTS,) Tj
+/F1 10 Tf
+1 0 0 1 54 648 Tm
+(async processing with Celery and Redis.) Tj
+/F2 11.5 Tf
+1 0 0 1 54 626 Tm
+(EXPERIENCE) Tj
+/F2 10.5 Tf
+1 0 0 1 54 610 Tm
+(Software Engineer — The One Technologies \(Jan 2026 - Present\)) Tj
+/F1 10 Tf
+1 0 0 1 54 595 Tm
+(- Backend of Kalimera.ai \(AI voice agent platform\): LangGraph agent workflows,) Tj
+/F1 10 Tf
+1 0 0 1 54 581 Tm
+(  dynamic LLM routing, Pinecone RAG, ElevenLabs STT/TTS, agent configuration,) Tj
+/F1 10 Tf
+1 0 0 1 54 567 Tm
+(  inbound/outbound calling, campaign management, call logs, usage-based billing,) Tj
+/F1 10 Tf
+1 0 0 1 54 553 Tm
+(  PostgreSQL, Redis, Celery/Celery Beat.) Tj
+/F2 11.5 Tf
+1 0 0 1 54 531 Tm
+(PROJECTS) Tj
+/F2 10 Tf
+1 0 0 1 54 515 Tm
+(1. Kalimera.ai — AI Voice Agent Platform Backend) Tj
+/F1 10 Tf
+1 0 0 1 54 501 Tm
+(   LangGraph workflows, dynamic LLM routing, Pinecone RAG, ElevenLabs STT/TTS,) Tj
+/F1 10 Tf
+1 0 0 1 54 487 Tm
+(   inbound/outbound calling, campaign management, call logs, usage-based billing.) Tj
+/F2 10 Tf
+1 0 0 1 54 469 Tm
+(2. SEO Audit & Optimization Platform) Tj
+/F1 10 Tf
+1 0 0 1 54 455 Tm
+(   Crawler with BeautifulSoup/Selenium, checks for meta tags, headings, canonicals,) Tj
+/F1 10 Tf
+1 0 0 1 54 441 Tm
+(   OpenGraph, broken links, redirects, ALT text, sitemap, robots.txt, duplicate) Tj
+/F1 10 Tf
+1 0 0 1 54 427 Tm
+(   content, AI keyword-stuffing/content analysis, scoring system, PDF export.) Tj
+/F2 11.5 Tf
+1 0 0 1 54 405 Tm
+(SKILLS) Tj
+/F1 10 Tf
+1 0 0 1 54 389 Tm
+(Languages: Python, JavaScript, SQL) Tj
+/F1 10 Tf
+1 0 0 1 54 375 Tm
+(Frameworks & Scraping: FastAPI, LangGraph, Celery, Celery Beat, BeautifulSoup, Selenium) Tj
+/F1 10 Tf
+1 0 0 1 54 361 Tm
+(AI & Vector: LLMs, RAG, AI Agents, ElevenLabs, Pinecone) Tj
+/F1 10 Tf
+1 0 0 1 54 347 Tm
+(Data & APIs: PostgreSQL, Redis, REST APIs, Google Search Console API, Git, GitHub) Tj
+/F2 11.5 Tf
+1 0 0 1 54 325 Tm
+(EDUCATION) Tj
+/F1 10 Tf
+1 0 0 1 54 309 Tm
+(MSc IT \(2024 - 2026\) — Gujarat University) Tj
+/F1 10 Tf
+1 0 0 1 54 295 Tm
+(BSc IT \(2021 - 2024\) — Gujarat University) Tj
+ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3020
+%%EOF
